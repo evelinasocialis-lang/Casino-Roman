@@ -1,0 +1,217 @@
+body {
+background-color: #122b1d; 
+color: white;
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 20px;
+text-align: center;
+}
+
+/* Caixa central */
+.caixa-principal {
+background-color: #1c1c1c;
+max-width: 750px;
+margin: 0 auto;
+padding: 25px;
+border: 4px solid #d4af37; 
+border-radius: 15px;
+}
+
+.img-topo {
+max-width: 250px;
+height: auto;
+margin-bottom: 10px;
+border-radius: 8px;
+}
+
+h1 {
+color: #ffd700;
+margin-bottom: 5px;
+}
+
+.subtitulo {
+color: #cccccc;
+margin-top: 0;
+}
+
+.caixa-musica {
+background-color: #2a2a2a;
+padding: 10px;
+border-radius: 8px;
+margin-bottom: 15px;
+}
+
+/* Painel de saldo e tentativas */
+.painel-info {
+display: flex;
+justify-content: space-around;
+background-color: #0f3d24;
+border: 2px solid #ffd700;
+border-radius: 10px;
+padding: 10px;
+font-size: 18px;
+margin-bottom: 20px;
+}
+
+.seccao {
+background-color: #262626;
+padding: 15px;
+border-radius: 10px;
+margin-bottom: 20px;
+border: 1px solid #444444;
+}
+
+h3 {
+color: #ffd700;
+margin-top: 0;
+}
+
+/* Formulário e Inputs */
+label {
+display: block;
+margin-top: 10px;
+font-weight: bold;
+}
+
+input[type="text"],
+input[type="number"] {
+width: 60%;
+padding: 8px;
+margin-top: 5px;
+border-radius: 5px;
+border: 2px solid #d4af37;
+font-size: 16px;
+text-align: center;
+}
+
+/* Botões com imagens das notas */
+.notas-container {
+display: flex;
+justify-content: center;
+gap: 10px;
+margin-top: 12px;
+flex-wrap: wrap;
+}
+
+.btn-nota {
+background-color: #333333;
+color: white;
+border: 2px solid #d4af37;
+border-radius: 8px;
+padding: 8px;
+cursor: pointer;
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+
+.btn-nota:hover {
+background-color: #4a4a4a;
+}
+
+.btn-nota img {
+width: 80px;
+height: 40px;
+object-fit: cover;
+margin-bottom: 5px;
+border-radius: 4px;
+}
+
+.opcao-dicas {
+margin: 15px 0;
+font-size: 15px;
+color: #ffd700;
+}
+
+.opcao-dicas label {
+display: inline;
+cursor: pointer;
+}
+
+/* Botão principal de aposta */
+.btn-principal {
+background-color: #d4af37;
+color: black;
+font-weight: bold;
+font-size: 18px;
+padding: 12px 30px;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+margin-top: 10px;
+}
+
+.btn-principal:hover {
+background-color: #ffdf00;
+}
+
+.btn-principal:disabled {
+background-color: #666666;
+color: #aaaaaa;
+cursor: not-allowed;
+}
+
+/* Caixa de mensagens */
+.mensagem {
+background-color: #333333;
+border: 2px solid #ffffff;
+padding: 15px;
+border-radius: 8px;
+font-size: 18px;
+font-weight: bold;
+margin-bottom: 20px;
+}
+
+/* Estilo do Cheque Final */
+.cheque {
+background-color: #fdf6e3;
+color: #111111;
+border: 4px double #1a5c38;
+padding: 20px;
+border-radius: 10px;
+margin-bottom: 20px;
+text-align: left;
+}
+
+.cheque h2 {
+text-align: center;
+color: #1a5c38;
+margin-top: 0;
+}
+
+.assinatura {
+text-align: right;
+margin-top: 20px;
+}
+
+.btn-novo {
+background-color: #1a5c38;
+color: white;
+padding: 10px 20px;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+font-size: 16px;
+}
+
+/* Tabela de Histórico */
+table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 10px;
+}
+
+th, td {
+border: 1px solid #d4af37;
+padding: 10px;
+text-align: center;
+}
+
+th {
+background-color: #d4af37;
+color: black;
+}
+
+tr:nth-child(even) {
+background-color: #333333;
+}

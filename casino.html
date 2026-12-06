@@ -1,0 +1,134 @@
+
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>Casino Roman</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="corpo-pagina">
+
+<div class="caixa-principal">
+
+<img src="images/casinophoto.jpg" alt="Logótipo Casino" class="img-topo">
+
+<h1>🎰 Casino Roman - Adivinha o Número 🎰</h1>
+<p class="subtitulo">Descobre o número secreto entre 1 e 10!</p>
+
+<!-- Música de fundo de casino -->
+<div class="caixa-musica">
+<p>🎵 Música Ambiente</p>
+<audio id="musica-casino" controls loop>
+<source src="https://www.epidemicsound.com/music/tracks/9dd8a36e-3fc4-44ec-b9a2-016dcfb727ee/" type="audio/mpeg">
+</audio>
+</div>
+
+<!-- Painel de Saldo e Tentativas -->
+<div class="painel-info">
+<p>💰 Saldo Atual: <strong><span id="texto-saldo">0</span> €</strong></p>
+<p>🎯 Tentativas: <strong><span id="texto-tentativas">0</span></strong></p>
+</div>
+
+<!-- Secção de Carregamento de Saldo com Imagens de Notas -->
+<div class="seccao">
+<h3>1. Carregar Saldo (Clica numa nota)</h3>
+<div class="notas-container">
+<button type="button" class="btn-nota" onclick="carregarSaldo(5)">
+<img src="images/nota5.jpeg" alt="Nota 5€">
+<span>+ 5€</span>
+</button>
+<button type="button" class="btn-nota" onclick="carregarSaldo(10)">
+<img src="images/nota10.jpg" alt="Nota 10€">
+<span>+ 10€</span>
+</button>
+<button type="button" class="btn-nota" onclick="carregarSaldo(20)">
+<img src="images/nota20.jpg" alt="Nota 20€">
+<span>+ 20€</span>
+</button>
+<button type="button" class="btn-nota" onclick="carregarSaldo(50)">
+<img src="images/nota50.png" alt="Nota 50€">
+<span>+ 50€</span>
+</button>
+</div>
+</div>
+
+<!-- Formulário de Aposta -->
+<form id="form-aposta" class="seccao">
+<h3>Faz a tua Aposta</h3>
+
+<label for="nome-jogador">Nome do Jogador:</label>
+<input type="text" id="nome-jogador" placeholder="Escreve o teu nome" required>
+
+<label for="numero-aposta">Escolhe um número (1 a 10):</label>
+<input type="number" id="numero-aposta" min="1" max="10" placeholder="Ex: 7" required>
+
+<label for="valor-aposta">Valor a apostar (€) - Clica nas notas ou escreve:</label>
+<input type="number" id="valor-aposta" min="1" value="0" required>
+
+<!-- Imagens de notas para definir o valor da aposta -->
+<div class="notas-container">
+<button type="button" class="btn-nota" onclick="adicionarValorAposta(5)">
+<img src="images/nota5.jpeg" alt="Apostar 5€">
+<span>Apostar 5€</span>
+</button>
+<button type="button" class="btn-nota" onclick="adicionarValorAposta(10)">
+<img src="images/nota10.jpg" alt="Apostar 10€">
+<span>Apostar 10€</span>
+</button>
+<button type="button" class="btn-nota" onclick="adicionarValorAposta(20)">
+<img src="images/nota20.jpg" alt="Apostar 20€">
+<span>Apostar 20€</span>
+</button>
+<button type="button" class="btn-nota" onclick="adicionarValorAposta(20)">
+<img src="images/nota50.png" alt="Apostar 50€">
+<span>Apostar 50€</span>
+</button>
+<button type="button" class="btn-nota" onclick="limparValorAposta()">
+<span>Limpar Aposta</span>
+</button>
+</div>
+
+<!-- Opção de jogar com dicas ou sem dicas -->
+<div class="opcao-dicas">
+<input type="checkbox" id="usar-dicas">
+<label for="usar-dicas">Jogar com Dicas/Pistas (Desconto de 10% no prémio)</label>
+</div>
+
+<button type="button" id="btn-apostar" class="btn-principal" onclick="jogar()">APOSTAR AGORA</button>
+</form>
+
+<!-- Área de Mensagens e Pistas -->
+<div id="area-mensagem" class="mensagem">
+Carrega o teu saldo e faz a tua primeira aposta!
+</div>
+
+<!-- Cheque emitido no fim do jogo -->
+<div id="cheque-premio" class="cheque" style="display: none;">
+<h2>🏦 CHEQUE OFICIAL - CASINO ROYAL 🏦</h2>
+<p>Pague-se por este cheque a: <strong id="cheque-nome"></strong></p>
+<p>A quantia de: <strong id="cheque-valor"></strong></p>
+<p class="assinatura">Assinatura: <em>Direção do Casino Roman</em></p>
+<button type="button" class="btn-novo" onclick="reiniciarJogo()">Jogar Novamente</button>
+</div>
+
+<!-- Tabela de Histórico de Apostas -->
+<div class="seccao">
+<h3>📋 Histórico de Jogadas</h3>
+<table>
+<thead>
+<tr>
+<th>Tentativa</th>
+<th>Número Apostado</th>
+<th>Valor Apostado</th>
+<th>Resultado / Pista</th>
+</tr>
+</thead>
+<tbody id="tabela-historico">
+
+</tbody>
+</table>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
